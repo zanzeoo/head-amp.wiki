@@ -1,1 +1,2 @@
-Welcome to the head-amp wiki!
+Welcome to the Capsule amplifier wiki!
+
